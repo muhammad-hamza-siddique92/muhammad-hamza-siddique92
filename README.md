@@ -1,16 +1,17 @@
-## Hi there 👋
+# Muhammad Hamza Siddique
 
-<!--
-**muhammad-hamza-siddique92/muhammad-hamza-siddique92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✨ Digital Creator · 🎬 Cinematic Content · 📸 Photography
 
-Here are some ideas to get you started:
+I build visual, premium digital experiences — from pose-studio camera tools to modern business websites.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently building
+- 📸 **Photoshoot Pose Studio** — guided pose frames for full photoshoots and selfies
+- 💻 **Business websites** — clean, professional, mobile-first web experiences
+- 🎬 **Cinematic content** — high-quality visual storytelling
+
+### Focus
+`Web Experiences` · `Camera Tools` · `Visual Design` · `Cinematic Content`
+
+---
+
+🇵🇰 Pakistan
